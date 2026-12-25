@@ -103,5 +103,7 @@ This project is licensed under the [Apache License 2.0](LICENSE). The face model
 
 - Detection and recognition code is adapted from [AxFaceUnlock](https://github.com/AxionAOSP/android_packages_apps_AxFaceUnlock) by AxionOS, under Apache-2.0. See `LICENSE-AxFaceUnlock`.
 - `blaze_face_short_range.tflite` and `face_landmark.tflite` are face models from Google's [MediaPipe](https://github.com/google-ai-edge/mediapipe).
-- `facenet_512.tflite` comes from the AxFaceUnlock repository. Its original source and license have not been confirmed, so check them before you redistribute it or a built APK.
+- `facenet_512.tflite` is the Facenet512 model from [DeepFace](https://github.com/serengil/deepface_models), converted to TensorFlow Lite. All of its weight layers match the original. DeepFace and [facenet](https://github.com/davidsandberg/facenet), which it credits, are both under the MIT license. The model was trained on photos of people collected by others, and the terms for those photos are less clear, so check them yourself before any commercial use.
 - [TensorFlow Lite](https://www.tensorflow.org/) is downloaded at build time.
+
+The full notices are in `THIRD_PARTY_NOTICES.txt`. Include that file, `LICENSE` and `LICENSE-AxFaceUnlock` with any APK you share.
