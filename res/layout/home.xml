@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:fillViewport="true">
+    <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="24dp" android:animateLayoutChanges="true">
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="72dp" android:layout_marginStart="8dp" android:text="@string/app"/>
+        <TextView style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_marginTop="8dp" android:text="@string/intro"/>
+        <faceunlock.RingView android:id="@+id/ring" android:layout_width="184dp" android:layout_height="184dp" android:layout_gravity="center_horizontal" android:layout_marginTop="28dp" android:layout_marginBottom="28dp" android:importantForAccessibility="no"/>
+        <Button android:id="@+id/setup" style="@style/Filled" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="@string/setup"/>
+        <LinearLayout android:id="@+id/bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp" android:layout_marginBottom="14dp" android:background="@drawable/bar" android:gravity="center_vertical" android:paddingStart="24dp" android:paddingEnd="20dp">
+            <Switch android:id="@+id/use" android:layout_width="match_parent" android:layout_height="72dp" android:background="@null" android:text="@string/use" android:textSize="20sp" android:textColor="@color/text" android:thumb="@drawable/thumb" android:track="@drawable/track" android:switchMinWidth="52dp" android:thumbTextPadding="0dp" android:thumbTint="@null" android:trackTint="@null" android:showText="false"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/try_it" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:layout_marginTop="2dp"
+            android:background="@drawable/row_top" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="14dp" android:paddingBottom="14dp" android:focusable="true" android:clickable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_eye" android:importantForAccessibility="no"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="20dp" android:orientation="vertical">
+                <TextView style="@style/RowTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/try_title"/>
+                <TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/try_sum"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/redo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:layout_marginTop="2dp"
+            android:background="@drawable/row_mid" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="14dp" android:paddingBottom="14dp" android:focusable="true" android:clickable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_face" android:importantForAccessibility="no"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="20dp" android:orientation="vertical">
+                <TextView style="@style/RowTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/redo_title"/>
+                <TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/redo_sum"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/delete" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:layout_marginTop="2dp"
+            android:background="@drawable/row_bottom" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="14dp" android:paddingBottom="14dp" android:focusable="true" android:clickable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_delete" android:importantForAccessibility="no"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="20dp" android:orientation="vertical">
+                <TextView style="@style/RowTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/delete_title"/>
+                <TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/delete_sum"/>
+            </LinearLayout>
+        </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/warn" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" android:textColor="@color/error" android:text="@string/agent_off" android:visibility="gone"/>
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_marginTop="28dp" android:layout_marginStart="8dp" android:src="@drawable/ic_info" android:importantForAccessibility="no"/>
+        <TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" android:text="@string/about"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,14 @@
+# Signing key: never publish. Anyone who has it can sign updates to the installed app.
+key.jks
+key.pass
+
+# Personal notes
+NOTES.md
+
+# Built or downloaded
+/out*/
+/out*.apk*
+/files/*.apk
+/files/*.idsig
+/deps/
+/assets/facenet_512.tflite

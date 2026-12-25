@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Face Unlock</string>
+    <string name="intro">Look at your phone and blink to unlock it.</string>
+    <string name="use">Use Face Unlock</string>
+    <string name="setup">Set up Face Unlock</string>
+    <string name="try_title">Try it</string>
+    <string name="try_sum">See if your phone recognizes you</string>
+    <string name="redo_title">Set up again</string>
+    <string name="redo_sum">Replace your face with a new scan</string>
+    <string name="delete_title">Delete face</string>
+    <string name="delete_sum">Turn off Face Unlock and remove your face data</string>
+    <string name="about">You\'ll need your PIN after a restart, and sometimes to confirm it\'s you.\n\nYour phone could be unlocked by someone holding it up to your face, or possibly with a video of you. For more protection, use only a PIN.\n\nYour face data stays on this phone. No pictures are saved.</string>
+    <string name="agent_off">Face Unlock is blocked. Turn it on under Trust agents in your phone\'s security settings.</string>
+    <string name="delete_ask">Delete your face?</string>
+    <string name="delete_body">You\'ll unlock your phone with your PIN. You can set up Face Unlock again at any time.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="back">Back</string>
+    <string name="pin_reason">Confirm your PIN to set up Face Unlock</string>
+    <string name="need_pin">Set a screen lock PIN first. Face Unlock needs it as a backup.</string>
+</resources>
