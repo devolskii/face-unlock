@@ -64,6 +64,8 @@ The result is `files/FaceUnlock.apk`. The first build creates your signing key, 
 
 > **This changes the system partition and can stop the phone from starting.** Back up your data first and know how to use your recovery. If Android enforces privileged permissions, the phone won't boot when the app is present without its permission file.
 
+Download `face-unlock-v2.3.zip` from [Releases](https://github.com/devolskii/face-unlock/releases) and unzip it, or [build the app](#build) yourself first. The source code alone doesn't include the app.
+
 1. Set a screen lock PIN.
 2. In Developer options, turn on **USB debugging** and **Rooted debugging**.
 3. Connect the phone, run `./install.sh`, then restart it with `adb reboot`.

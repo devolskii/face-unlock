@@ -2,6 +2,10 @@
 # Needs Developer options > Rooted debugging. Reboot the phone afterwards.
 set -e
 cd "$(dirname "$0")/files"
+# check everything is here before touching the phone
+for f in FaceUnlock.apk privapp-permissions-local.faceunlock.xml 71-face-unlock.sh; do
+  [ -s "$f" ] || { echo "Missing files/$f. Download the release zip, or run build.sh first."; exit 1; }
+done
 adb root; sleep 3; adb wait-for-device
 [ "$(adb shell id -u)" = 0 ] || { echo "Turn on Rooted debugging first"; exit 1; }
 adb shell 'mount -o remount,rw / && mkdir -p /system/priv-app/FaceUnlock'
